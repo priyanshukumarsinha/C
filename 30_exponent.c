@@ -4,6 +4,7 @@
 
 int calcPower(int, int);
 
+#ifndef INCLUDED // skipped when another program includes this file
 int main()
 {
     int x,y;
@@ -13,10 +14,11 @@ int main()
 
     return 0;
 }
+#endif
 
 int calcPower(int x, int y)
 {
-    if(y>1)
+    if(y>0)
         return x * calcPower(x, y-1); //recursion y times
-    return x;
+    return 1; //anything to the power 0 is 1
 }

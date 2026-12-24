@@ -24,5 +24,5 @@ int LCM(int x, int y)
     if(n%x ==0 && n%y ==0) //LCM of x and y should be divisible by both of them
         return n;
     n++; //check for all n>1
-    LCM(x,y);
+    return LCM(x,y);
 }

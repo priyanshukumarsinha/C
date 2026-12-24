@@ -23,5 +23,6 @@ int revNum(int n)
 {
     number = number *10 + n%10;
     if(n%10!=n)
-        revNum(n/10);
+        return revNum(n/10);
+    return number;
 }
