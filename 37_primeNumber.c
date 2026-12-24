@@ -5,20 +5,22 @@
 
 int isPrime(int);
 
-// int main()
-// {
-//     int num;
-//     printf("Enter a Number : ");
-//     scanf("%d", &num);
+#ifndef INCLUDED // skipped when another program includes this file
+int main()
+{
+    int num;
+    printf("Enter a Number : ");
+    scanf("%d", &num);
 
-//     if(isPrime(num))
-//         printf("%d is a Prime Number", num);
-//     else    
-//         printf("%d is not a Prime Number", num);
+    if(isPrime(num))
+        printf("%d is a Prime Number", num);
+    else    
+        printf("%d is not a Prime Number", num);
 
-//     printf("\n");
-//     return 0;
-// }
+    printf("\n");
+    return 0;
+}
+#endif
 
 
 int n=2; //start checking factors from 2 since 1 will always be a factor
@@ -40,5 +42,5 @@ int isPrime(int x)
             return 1; 
         }
     n++;
-    isPrime(x);
+    return isPrime(x);
 }

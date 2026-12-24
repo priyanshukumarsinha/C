@@ -2,6 +2,7 @@
 //Author : Priyanshu Kumar Sinha // Date : 25 Aug 2022
 
 #include<stdio.h>
+#define INCLUDED
 #include "30_exponent.c"
 
 int binToDec(long int);
@@ -32,14 +33,14 @@ int binToDec(long int b)
     int last = b%10;
 
     //put it to the power of 2
-    dec = dec + calcPower(2*last, i);
+    dec = dec + last * calcPower(2, i);
 
     //change b i.e b/10
     b=b/10;
     i++;
 
     if(b>0)
-        binToDec(b);
+        return binToDec(b);
     else 
         return dec;
 }

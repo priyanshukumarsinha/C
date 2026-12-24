@@ -2,6 +2,7 @@
 //Author : Priyanshu Kumar Sinha // Date : 25 Aug 2022
 
 #include<stdio.h>
+#define INCLUDED
 #include "41_coPrimeNumbers.c"
 
 void printNCoPrimes(int);

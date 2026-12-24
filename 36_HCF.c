@@ -6,6 +6,7 @@
 int HCF(int, int);
 void swap(int *, int *);
 
+#ifndef INCLUDED // skipped when another program includes this file
 int main()
 {
     int num1, num2;
@@ -20,6 +21,7 @@ int main()
     printf("HCF of %d and %d is %d\n", num1, num2, HCF(num1,num2));
     return 0;
 }
+#endif
 
 int n=1; //start checking factors from 1
 int hcf; //put common factors in hcf and return the highest one
@@ -33,10 +35,13 @@ int HCF(int x, int y) //x>y
             hcf = n; //updates highest common factor
     }
     else
+    {
+        n=1; //so that the next call starts from 1 again
         return hcf; //and at last when all the factors have been checked it returns the highest common factor
+    }
 
     n++; //for checking another number if it is a common factor of  x and y
-    HCF(x,y); //recursion
+    return HCF(x,y); //recursion
 }
 
 //copied from "6-xtra-swapTwoNumberFunction.c"

@@ -1,8 +1,10 @@
 // move text on screen with keystrokes
 
 #include<stdio.h>
-#include<3_nameAtTheCenterOfScreen.c> //to use gotoxy which we used earlier
+#define INCLUDED
+#include "3_nameAtTheCenterOfScreen.c" //to use gotoxy which we used earlier
 #include<windows.h>
+#include<stdlib.h>
 
 void input();
 
@@ -15,9 +17,9 @@ int main()
 
     while(1){ //to exit press any key other than arrow keys
         input(); //continuously takes input // press enter after every input
-        if(x>0 & y>0)
+        if(x>0 && y>0)
         {
-            system("clr"); //need windows.h for this also
+            system("cls"); //need windows.h for this also
             gotoxy(x,y); //no need to define here again we already included the file
             printf("%s",name); //prints this again at new position
         }
